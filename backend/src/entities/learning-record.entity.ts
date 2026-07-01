@@ -19,10 +19,10 @@ export class LearningRecord {
   @Column({ name: 'child_id', unsigned: true })
   childId: number;
 
-  @Column({ name: 'vocabulary_id', unsigned: true, nullable: true })
+  @Column({ name: 'vocabulary_id', type: 'int', unsigned: true, nullable: true })
   vocabularyId: number | null;
 
-  @Column({ name: 'reading_book_id', unsigned: true, nullable: true })
+  @Column({ name: 'reading_book_id', type: 'int', unsigned: true, nullable: true })
   readingBookId: number | null;
 
   @Column({ name: 'activity_type', type: 'enum', enum: ['word_learn', 'word_repeat', 'game', 'reading', 'daily_task'] })

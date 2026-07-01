@@ -26,7 +26,7 @@ export class Child {
   @Column({ length: 50 })
   name: string;
 
-  @Column({ length: 255, nullable: true })
+  @Column({ type: 'varchar', length: 255, nullable: true })
   avatar: string | null;
 
   @Column({ type: 'tinyint', unsigned: true, default: 4 })
